@@ -1,5 +1,18 @@
 # AgroData
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-16a34a?style=for-the-badge)](https://agrodata-ba.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-Vercel-black?style=flat-square&logo=vercel)](https://vercel.com/)
+[![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?style=flat-square&logo=render)](https://render.com/)
+[![Database](https://img.shields.io/badge/Database-Supabase-3FCF8E?style=flat-square&logo=supabase)](https://supabase.com/)
+[![Automation](https://img.shields.io/badge/Scheduler-GitHub_Actions-2088FF?style=flat-square&logo=githubactions)](https://github.com/features/actions)
+
+
+## Dashboard Preview
+
+![AgroData Dashboard](docs/images/dashboard.png)
+
+**Live application:** https://agrodata-ba.vercel.app/
+
 Dashboard of agricultural price quotations collected from the SEAGRI Bahia public listing. It stores quotations in PostgreSQL, exposes them through a FastAPI service, and shows averages, ranges, and market movements in a Next.js interface.
 
 The data source is the SEAGRI quotation page at `https://www.ba.gov.br/seagri/cotacao`. The collector reads the published HTML tables. It does not use a private API.
